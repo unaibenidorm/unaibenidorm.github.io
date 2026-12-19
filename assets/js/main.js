@@ -331,7 +331,11 @@
         if (repo && Number.isFinite(repo.stargazers_count)) el.textContent = String(repo.stargazers_count);
       });
 
-      const originals = repos.filter((r) => !r.fork && r.name.toLowerCase() !== 'unaibenidorm');
+      // Featured open-source projects only: skip forks, the profile README repo and this website repo
+      const originals = repos.filter((r) => {
+        const name = r.name.toLowerCase();
+        return !r.fork && name !== 'unaibenidorm' && !name.endsWith('.github.io');
+      });
       if (originals.length) {
         const totalStars = originals.reduce((sum, r) => sum + (r.stargazers_count || 0), 0);
         $$('[data-stat="stars"]').forEach((el) => {
