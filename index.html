@@ -1,0 +1,1135 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unai Lomas Javaloyes — Especialista en TI · Ciberseguridad · Linux &amp; Open Source</title>
+  <meta name="description" content="Portfolio de Unai Lomas Javaloyes: graduado en ASIR, especialista en TI y apasionado del software libre. Ciberseguridad, Linux, redes y desarrollo de aplicaciones GTK4/GNOME. Más de 40 certificaciones y proyectos open source.">
+  <meta name="author" content="Unai Lomas Javaloyes">
+  <meta name="keywords" content="Unai Lomas Javaloyes, ASIR, Especialista en TI, Ciberseguridad, Linux, GNOME, GTK4, SysAdmin, Redes, Cloud, Open Source, Benidorm">
+  <meta name="theme-color" content="#0a0908">
+  <meta name="color-scheme" content="dark light">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://unaibenidorm.github.io/">
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Unai Lomas Javaloyes">
+  <meta property="og:title" content="Unai Lomas Javaloyes — Especialista en TI · Ciberseguridad · Linux &amp; Open Source">
+  <meta property="og:description" content="Graduado en ASIR, especialista en TI y desarrollador open source. Ciberseguridad, Linux, redes y apps GTK4/GNOME. 43 certificaciones y 7 proyectos en GitHub.">
+  <meta property="og:url" content="https://unaibenidorm.github.io/">
+  <meta property="og:image" content="https://unaibenidorm.github.io/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Unai Lomas Javaloyes — Especialista en TI, Ciberseguridad, Linux y Open Source">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Unai Lomas Javaloyes — Especialista en TI · Ciberseguridad · Linux &amp; Open Source">
+  <meta name="twitter:description" content="Graduado en ASIR, especialista en TI y desarrollador open source. Ciberseguridad, Linux, redes y apps GTK4/GNOME.">
+  <meta name="twitter:image" content="https://unaibenidorm.github.io/assets/img/og-image.png">
+
+  <!-- Icons & manifest -->
+  <link rel="icon" href="assets/img/favicon.ico" sizes="any">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/favicon-180.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Fonts (self-hosted, variable) -->
+  <link rel="preload" href="assets/fonts/spacegrotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Early theme + language setup (before paint) -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var t = localStorage.getItem('ulj-theme');
+        d.dataset.theme = t === 'light' || t === 'dark' ? t : 'dark';
+        var l = localStorage.getItem('ulj-lang');
+        d.lang = l === 'en' || l === 'es' ? l : 'es';
+      } catch (e) {
+        d.dataset.theme = d.dataset.theme || 'dark';
+      }
+      // Safety net: if main.js never finishes booting, reveal all content anyway
+      setTimeout(function () {
+        if (!window.__uljReady) d.classList.remove('js');
+      }, 3500);
+    })();
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Unai Lomas Javaloyes",
+    "url": "https://unaibenidorm.github.io/",
+    "image": "https://unaibenidorm.github.io/assets/img/avatar.jpg",
+    "jobTitle": "Especialista en TI",
+    "email": "mailto:unaibenidorm@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Benidorm",
+      "addressRegion": "Alicante",
+      "addressCountry": "ES"
+    },
+    "alumniOf": [
+      { "@type": "EducationalOrganization", "name": "IES Pere Maria Orts i Bosch" },
+      { "@type": "EducationalOrganization", "name": "IES L'Almadrava" }
+    ],
+    "knowsAbout": ["Linux", "Ciberseguridad", "Redes", "Cloud", "GTK4", "GNOME", "Python", "Administración de sistemas"],
+    "knowsLanguage": [
+      { "@type": "Language", "name": "Español" },
+      { "@type": "Language", "name": "English" },
+      { "@type": "Language", "name": "Valencià" }
+    ],
+    "sameAs": [
+      "https://github.com/unaibenidorm",
+      "https://www.linkedin.com/in/unai-lomas-javaloyes-51050b345/"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#inicio">
+    <span class="es">Saltar al contenido</span><span class="en">Skip to content</span>
+  </a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+  <!-- ======================================================================
+       SVG icon sprite
+       ====================================================================== -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true" focusable="false">
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M19 12l-7 7-7-7"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14L21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><path d="M4 17l6-6-6-6M12 19h8"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M12 12V8"/></symbol>
+    <symbol id="i-graduation" viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2.5 9 2.5 12 0v-5"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3zM19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15zM5 2l.7 1.8L7.5 4.5 5.7 5.2 5 7l-.7-1.8L2.5 4.5l1.8-.7L5 2z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="8" rx="2"/><rect x="2" y="13" width="20" height="8" rx="2"/><path d="M6 7h.01M6 17h.01"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19a4.5 4.5 0 1 0-.44-8.98A7 7 0 1 0 6.5 19h11z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5L17 22l-5-3-5 3 1.5-8.5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21.2l7.8-7.7 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z"/></symbol>
+  </svg>
+
+  <!-- ======================================================================
+       HEADER
+       ====================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Unai Lomas — Inicio" data-es-aria-label="Unai Lomas — Volver al inicio" data-en-aria-label="Unai Lomas — Back to top">
+        <span class="brand-mark" aria-hidden="true">UL</span>
+        <span class="brand-text">unai<span class="brand-accent">.</span>lomas</span>
+      </a>
+
+      <nav class="nav" id="primaryNav" aria-label="Navegación principal" data-es-aria-label="Navegación principal" data-en-aria-label="Primary navigation">
+        <a class="nav-link" href="#inicio"><span class="es">Inicio</span><span class="en">Home</span></a>
+        <a class="nav-link" href="#sobre-mi"><span class="es">Sobre mí</span><span class="en">About</span></a>
+        <a class="nav-link" href="#stack"><span class="es">Stack</span><span class="en">Stack</span></a>
+        <a class="nav-link" href="#proyectos"><span class="es">Proyectos</span><span class="en">Projects</span></a>
+        <a class="nav-link" href="#trayectoria"><span class="es">Trayectoria</span><span class="en">Experience</span></a>
+        <a class="nav-link" href="#certificaciones"><span class="es">Certificaciones</span><span class="en">Certifications</span></a>
+        <a class="nav-link" href="#contacto"><span class="es">Contacto</span><span class="en">Contact</span></a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma" data-es-aria-label="Idioma" data-en-aria-label="Language">
+          <button class="lang-btn" type="button" data-lang="es" aria-pressed="true" aria-label="Español">ES</button>
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+        </div>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Cambiar tema claro u oscuro" data-es-aria-label="Cambiar tema claro u oscuro" data-en-aria-label="Toggle light or dark theme">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-controls="primaryNav" aria-expanded="false" aria-label="Abrir menú">
+          <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"></use></svg>
+          <svg class="icon icon-close" aria-hidden="true"><use href="#i-x"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ====================================================================
+         HERO
+         ==================================================================== -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="grid-overlay"></div>
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+      </div>
+
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="badge-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span class="es">Graduado en ASIR · Especialista en TI</span>
+              <span class="en">ASIR Graduate · IT Specialist</span>
+            </span>
+
+            <p class="hero-kicker mono"><span class="prompt">$</span> whoami<span class="caret-blink">▍</span></p>
+
+            <h1 class="hero-title">
+              <span class="line">Unai</span>
+              <span class="line grad">Lomas Javaloyes</span>
+            </h1>
+
+            <p class="hero-roles">
+              <span class="role-arrow" aria-hidden="true">→</span>
+              <span id="roleText">Especialista en TI</span>
+              <span class="role-caret" aria-hidden="true"></span>
+            </p>
+
+            <p class="hero-bio es">
+              Graduado en <strong>Administración de Sistemas Informáticos en Red (ASIR)</strong> y especialista en TI. Diseño, implanto y mantengo infraestructuras, aprendo ciberseguridad cada día y construyo herramientas libres cuando el escritorio Linux se queda corto.
+            </p>
+            <p class="hero-bio en">
+              Higher-Level Technician in <strong>Network Computer Systems Administration (ASIR)</strong> and IT specialist. I design, deploy and maintain infrastructure, study cybersecurity every day and build open-source tools when the Linux desktop falls short.
+            </p>
+
+            <p class="hero-quote">“The quieter you become, the more you are able to hear.”</p>
+
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#proyectos">
+                <span class="es">Ver proyectos</span><span class="en">See projects</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
+              </a>
+              <a class="btn btn-ghost" href="#certificaciones">
+                <svg class="icon" aria-hidden="true"><use href="#i-award"></use></svg>
+                <span class="es">Certificaciones</span><span class="en">Certifications</span>
+              </a>
+              <a class="btn btn-ghost" href="#contacto">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
+                <span class="es">Contactar</span><span class="en">Get in touch</span>
+              </a>
+            </div>
+
+            <div class="hero-socials">
+              <span class="hero-socials-label mono"><span class="es">ENCUÉNTRAME</span><span class="en">FIND ME</span></span>
+              <a class="social-btn" href="https://github.com/unaibenidorm" target="_blank" rel="noopener noreferrer" aria-label="GitHub: @unaibenidorm">
+                <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
+              </a>
+              <a class="social-btn" href="https://www.linkedin.com/in/unai-lomas-javaloyes-51050b345/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn: Unai Lomas Javaloyes">
+                <svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg>
+              </a>
+              <a class="social-btn" href="mailto:unaibenidorm@gmail.com" aria-label="Email: unaibenidorm@gmail.com">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="portrait-card">
+              <div class="portrait-frame">
+                <img class="portrait" src="assets/img/avatar.jpg" alt="Avatar de Unai Lomas Javaloyes" data-es-alt="Avatar de Unai Lomas Javaloyes" data-en-alt="Unai Lomas Javaloyes' avatar" width="460" height="460" fetchpriority="high">
+              </div>
+              <span class="float-chip chip-fedora">
+                <i class="tech-icon ti-fedora" aria-hidden="true"></i>
+                <span>Fedora &amp; GNOME</span>
+              </span>
+              <span class="float-chip chip-stars">
+                <svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg>
+                <span class="es"><span data-stat="stars">29</span> estrellas en GitHub</span>
+                <span class="en"><span data-stat="stars">29</span> stars on GitHub</span>
+              </span>
+            </div>
+
+            <div class="terminal-card" aria-hidden="true">
+              <div class="terminal-bar">
+                <span class="tdot red"></span><span class="tdot yellow"></span><span class="tdot green"></span>
+                <span class="terminal-title">unai@fedora: ~ — neofetch</span>
+              </div>
+              <div class="terminal-body">
+                <p><span class="t-prompt">unai@fedora</span><span class="t-dim"> ~ ❯ </span>neofetch</p>
+                <p><span class="t-key">OS</span>Fedora Linux x86_64</p>
+                <p><span class="t-key">DE</span>GNOME · Wayland · GTK4</p>
+                <p><span class="t-key">Role</span>IT Specialist</p>
+                <p><span class="t-key">Code</span>Python · C · JavaScript · Bash</p>
+                <p><span class="t-key">Certs</span>43 <span class="t-ok">✓</span> <span class="t-dim">· GPL-3.0</span></p>
+                <p><span class="t-prompt">unai@fedora</span><span class="t-dim"> ~ ❯ </span><span class="t-cursor"></span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-num"><span data-stat="stars">29</span><span class="accent">★</span></div>
+            <div class="stat-label"><span class="es">Estrellas en GitHub</span><span class="en">Stars on GitHub</span></div>
+          </div>
+          <div class="stat">
+            <div class="stat-num"><span data-stat="repos">7</span></div>
+            <div class="stat-label"><span class="es">Proyectos open source</span><span class="en">Open-source projects</span></div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">43</div>
+            <div class="stat-label"><span class="es">Certificaciones y títulos</span><span class="en">Certifications &amp; degrees</span></div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">3</div>
+            <div class="stat-label"><span class="es">Idiomas · ES · EN · VA</span><span class="en">Languages · ES · EN · VA</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TECH MARQUEE
+         ==================================================================== -->
+    <div class="marquee-section" aria-hidden="true">
+      <div class="marquee">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span class="marquee-item"><i class="tech-icon ti-linux"></i>Linux</span>
+            <span class="marquee-item"><i class="tech-icon ti-fedora"></i>Fedora</span>
+            <span class="marquee-item"><i class="tech-icon ti-archlinux"></i>Arch Linux</span>
+            <span class="marquee-item"><i class="tech-icon ti-debian"></i>Debian</span>
+            <span class="marquee-item"><i class="tech-icon ti-redhat"></i>Red Hat</span>
+            <span class="marquee-item"><i class="tech-icon ti-gnome"></i>GNOME</span>
+            <span class="marquee-item"><i class="tech-icon ti-gtk"></i>GTK4</span>
+            <span class="marquee-item"><i class="tech-icon ti-python"></i>Python</span>
+            <span class="marquee-item"><i class="tech-icon ti-c"></i>C</span>
+            <span class="marquee-item"><i class="tech-icon ti-javascript"></i>JavaScript</span>
+            <span class="marquee-item"><i class="tech-icon ti-gnubash"></i>Bash</span>
+            <span class="marquee-item"><i class="tech-icon ti-gstreamer"></i>GStreamer</span>
+            <span class="marquee-item"><i class="tech-icon ti-ffmpeg"></i>FFmpeg</span>
+            <span class="marquee-item"><i class="tech-icon ti-docker"></i>Docker</span>
+            <span class="marquee-item"><i class="tech-icon ti-ansible"></i>Ansible</span>
+            <span class="marquee-item"><i class="tech-icon ti-qemu"></i>QEMU/KVM</span>
+            <span class="marquee-item"><i class="tech-icon ti-wireguard"></i>WireGuard</span>
+            <span class="marquee-item"><i class="tech-icon ti-openvpn"></i>OpenVPN</span>
+            <span class="marquee-item"><i class="tech-icon ti-wireshark"></i>Wireshark</span>
+            <span class="marquee-item"><i class="tech-icon ti-kalilinux"></i>Kali Linux</span>
+            <span class="marquee-item"><i class="tech-icon ti-metasploit"></i>Metasploit</span>
+            <span class="marquee-item"><i class="tech-icon ti-burpsuite"></i>Burp Suite</span>
+            <span class="marquee-item"><i class="tech-icon ti-owasp"></i>OWASP</span>
+            <span class="marquee-item"><i class="tech-icon ti-postgresql"></i>PostgreSQL</span>
+            <span class="marquee-item"><i class="tech-icon ti-nginx"></i>Nginx</span>
+            <span class="marquee-item"><i class="tech-icon ti-cisco"></i>Cisco</span>
+            <span class="marquee-item"><i class="tech-icon ti-qiskit"></i>Qiskit</span>
+          </div>
+          <div class="marquee-group">
+            <span class="marquee-item"><i class="tech-icon ti-linux"></i>Linux</span>
+            <span class="marquee-item"><i class="tech-icon ti-fedora"></i>Fedora</span>
+            <span class="marquee-item"><i class="tech-icon ti-archlinux"></i>Arch Linux</span>
+            <span class="marquee-item"><i class="tech-icon ti-debian"></i>Debian</span>
+            <span class="marquee-item"><i class="tech-icon ti-redhat"></i>Red Hat</span>
+            <span class="marquee-item"><i class="tech-icon ti-gnome"></i>GNOME</span>
+            <span class="marquee-item"><i class="tech-icon ti-gtk"></i>GTK4</span>
+            <span class="marquee-item"><i class="tech-icon ti-python"></i>Python</span>
+            <span class="marquee-item"><i class="tech-icon ti-c"></i>C</span>
+            <span class="marquee-item"><i class="tech-icon ti-javascript"></i>JavaScript</span>
+            <span class="marquee-item"><i class="tech-icon ti-gnubash"></i>Bash</span>
+            <span class="marquee-item"><i class="tech-icon ti-gstreamer"></i>GStreamer</span>
+            <span class="marquee-item"><i class="tech-icon ti-ffmpeg"></i>FFmpeg</span>
+            <span class="marquee-item"><i class="tech-icon ti-docker"></i>Docker</span>
+            <span class="marquee-item"><i class="tech-icon ti-ansible"></i>Ansible</span>
+            <span class="marquee-item"><i class="tech-icon ti-qemu"></i>QEMU/KVM</span>
+            <span class="marquee-item"><i class="tech-icon ti-wireguard"></i>WireGuard</span>
+            <span class="marquee-item"><i class="tech-icon ti-openvpn"></i>OpenVPN</span>
+            <span class="marquee-item"><i class="tech-icon ti-wireshark"></i>Wireshark</span>
+            <span class="marquee-item"><i class="tech-icon ti-kalilinux"></i>Kali Linux</span>
+            <span class="marquee-item"><i class="tech-icon ti-metasploit"></i>Metasploit</span>
+            <span class="marquee-item"><i class="tech-icon ti-burpsuite"></i>Burp Suite</span>
+            <span class="marquee-item"><i class="tech-icon ti-owasp"></i>OWASP</span>
+            <span class="marquee-item"><i class="tech-icon ti-postgresql"></i>PostgreSQL</span>
+            <span class="marquee-item"><i class="tech-icon ti-nginx"></i>Nginx</span>
+            <span class="marquee-item"><i class="tech-icon ti-cisco"></i>Cisco</span>
+            <span class="marquee-item"><i class="tech-icon ti-qiskit"></i>Qiskit</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====================================================================
+         01 · ABOUT
+         ==================================================================== -->
+    <section class="section" id="sobre-mi">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-meta">
+            <span class="section-index">01</span>
+            <span class="section-kicker">~/sobre-mi</span>
+          </div>
+          <h2 class="section-title">
+            <span class="es">Ingeniería de sistemas con alma de software libre.</span>
+            <span class="en">Systems engineering with an open-source soul.</span>
+          </h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lead es">Soy Unai Lomas Javaloyes, Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR) y especialista en TI. Me muevo con soltura entre servidores, redes y escritorios Linux, y disfruto tanto diseñando infraestructuras como peleándome con un controlador hasta que funciona.</p>
+            <p class="lead en">I'm Unai Lomas Javaloyes, a Higher-Level Technician in Network Computer Systems Administration (ASIR) and IT specialist. I'm comfortable around servers, networks and Linux desktops, and I enjoy designing infrastructure as much as wrestling with a driver until it works.</p>
+
+            <p class="es">Mi experiencia combina soporte técnico y operaciones reales — Centauro Rent a Car y Algotech — con una formación continua y autodidacta en ciberseguridad ofensiva y defensiva, cloud e inteligencia artificial. Sumo más de 40 certificaciones y títulos, con especializaciones de Google, Microsoft, IBM, AWS y Palo Alto Networks.</p>
+            <p class="en">My background blends hands-on IT support and operations — Centauro Rent a Car and Algotech — with continuous, self-driven learning in offensive and defensive cybersecurity, cloud and artificial intelligence. I hold 40+ certifications and degrees, including specializations from Google, Microsoft, IBM, AWS and Palo Alto Networks.</p>
+
+            <p class="es">Cuando no estoy estudiando, mantengo mis propios proyectos open source: aplicaciones nativas GTK4/Libadwaita, extensiones de GNOME Shell y utilidades para Linux. Aprender construyendo cosas que uso a diario es lo que mejor se me da.</p>
+            <p class="en">When I'm not studying, I maintain my own open-source projects: native GTK4/Libadwaita apps, GNOME Shell extensions and Linux utilities. Learning by building things I use every day is what I do best.</p>
+
+            <blockquote class="quote">
+              <p>“The quieter you become, the more you are able to hear.”</p>
+              <cite><span class="es">— Mi lema</span><span class="en">— My motto</span></cite>
+            </blockquote>
+          </div>
+
+          <div class="about-cards">
+            <article class="about-card reveal" style="--d:0">
+              <div class="about-card-icon"><svg class="icon" aria-hidden="true"><use href="#i-terminal"></use></svg></div>
+              <h3><span class="es">Linux y software libre</span><span class="en">Linux &amp; open source</span></h3>
+              <p><span class="es">Fedora, Arch y Debian son mi día a día. Publico aplicaciones GTK4, extensiones de GNOME y controladores bajo licencia GPL-3.0.</span><span class="en">Fedora, Arch and Debian are my daily drivers. I publish GTK4 apps, GNOME extensions and drivers under GPL-3.0.</span></p>
+              <div class="about-card-tags">GTK4 · Libadwaita · GPL-3.0</div>
+            </article>
+            <article class="about-card reveal" style="--d:1">
+              <div class="about-card-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></div>
+              <h3><span class="es">Ciberseguridad</span><span class="en">Cybersecurity</span></h3>
+              <p><span class="es">Mentalidad ofensiva para defender mejor: pentesting, análisis de tráfico y respuesta a incidentes con un enfoque práctico.</span><span class="en">An offensive mindset for better defence: pentesting, traffic analysis and incident response with a practical approach.</span></p>
+              <div class="about-card-tags">CEH v12 · Security+ · Kali Linux</div>
+            </article>
+            <article class="about-card reveal" style="--d:2">
+              <div class="about-card-icon"><svg class="icon" aria-hidden="true"><use href="#i-network"></use></svg></div>
+              <h3><span class="es">Redes y sistemas</span><span class="en">Networks &amp; systems</span></h3>
+              <p><span class="es">Del direccionamiento IP y el routing a los servicios en red, la virtualización y la alta disponibilidad.</span><span class="en">From IP addressing and routing to network services, virtualisation and high availability.</span></p>
+              <div class="about-card-tags">CCNA · RHEL · QEMU/KVM · Docker</div>
+            </article>
+            <article class="about-card reveal" style="--d:3">
+              <div class="about-card-icon"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg></div>
+              <h3><span class="es">Desarrollo y datos</span><span class="en">Development &amp; data</span></h3>
+              <p><span class="es">Automatización y herramientas propias en Python, C, JavaScript y Bash. También análisis de datos, business intelligence e IA aplicada.</span><span class="en">Automation and my own tools in Python, C, JavaScript and Bash. Plus data analytics, business intelligence and applied AI.</span></p>
+              <div class="about-card-tags">Python · C · JavaScript · SQL</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         02 · STACK
+         ==================================================================== -->
+    <section class="section section-alt" id="stack">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-meta">
+            <span class="section-index">02</span>
+            <span class="section-kicker">~/stack</span>
+          </div>
+          <h2 class="section-title">
+            <span class="es">Tecnologías con las que trabajo.</span>
+            <span class="en">Technologies I work with.</span>
+          </h2>
+          <p class="section-lead">
+            <span class="es">Un stack construido a base de proyectos reales, laboratorios y certificaciones oficiales.</span>
+            <span class="en">A stack built on real projects, hands-on labs and official certifications.</span>
+          </p>
+        </div>
+
+        <div class="stack-grid">
+          <article class="stack-card reveal" style="--d:0">
+            <div class="stack-head">
+              <div class="stack-icon"><svg class="icon" aria-hidden="true"><use href="#i-terminal"></use></svg></div>
+              <div>
+                <h3><span class="es">Sistemas y Linux</span><span class="en">Systems &amp; Linux</span></h3>
+                <p class="stack-sub"><span class="es">Escritorio, servidores y contenedores</span><span class="en">Desktop, servers &amp; containers</span></p>
+              </div>
+            </div>
+            <div class="chips">
+              <span class="chip"><i class="tech-icon ti-linux" aria-hidden="true"></i>Linux</span>
+              <span class="chip"><i class="tech-icon ti-fedora" aria-hidden="true"></i>Fedora</span>
+              <span class="chip"><i class="tech-icon ti-archlinux" aria-hidden="true"></i>Arch Linux</span>
+              <span class="chip"><i class="tech-icon ti-debian" aria-hidden="true"></i>Debian</span>
+              <span class="chip"><i class="tech-icon ti-redhat" aria-hidden="true"></i>Red Hat</span>
+              <span class="chip"><i class="tech-icon ti-gnome" aria-hidden="true"></i>GNOME</span>
+              <span class="chip"><i class="tech-icon ti-gtk" aria-hidden="true"></i>GTK4</span>
+              <span class="chip"><i class="tech-icon ti-gnubash" aria-hidden="true"></i>Bash</span>
+              <span class="chip"><i class="tech-icon ti-docker" aria-hidden="true"></i>Docker</span>
+              <span class="chip"><i class="tech-icon ti-ansible" aria-hidden="true"></i>Ansible</span>
+              <span class="chip"><i class="tech-icon ti-qemu" aria-hidden="true"></i>QEMU/KVM</span>
+            </div>
+          </article>
+
+          <article class="stack-card reveal" style="--d:1">
+            <div class="stack-head">
+              <div class="stack-icon"><svg class="icon" aria-hidden="true"><use href="#i-network"></use></svg></div>
+              <div>
+                <h3><span class="es">Redes y cloud</span><span class="en">Networks &amp; cloud</span></h3>
+                <p class="stack-sub"><span class="es">Conectividad, servicios y nube</span><span class="en">Connectivity, services &amp; cloud</span></p>
+              </div>
+            </div>
+            <div class="chips">
+              <span class="chip"><i class="tech-icon ti-cisco" aria-hidden="true"></i>Cisco</span>
+              <span class="chip"><i class="tech-icon ti-wireguard" aria-hidden="true"></i>WireGuard</span>
+              <span class="chip"><i class="tech-icon ti-openvpn" aria-hidden="true"></i>OpenVPN</span>
+              <span class="chip"><i class="tech-icon ti-nordvpn" aria-hidden="true"></i>NordVPN</span>
+              <span class="chip"><i class="tech-icon ti-cloudflare" aria-hidden="true"></i>Cloudflare</span>
+              <span class="chip"><i class="tech-icon ti-nginx" aria-hidden="true"></i>Nginx</span>
+              <span class="chip"><i class="tech-icon ti-apache" aria-hidden="true"></i>Apache</span>
+              <span class="chip">AWS</span>
+              <span class="chip">Azure</span>
+              <span class="chip">TCP/IP</span>
+              <span class="chip"><span class="es">Routing y VLAN</span><span class="en">Routing &amp; VLANs</span></span>
+            </div>
+          </article>
+
+          <article class="stack-card reveal" style="--d:2">
+            <div class="stack-head">
+              <div class="stack-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></div>
+              <div>
+                <h3><span class="es">Ciberseguridad</span><span class="en">Cybersecurity</span></h3>
+                <p class="stack-sub"><span class="es">Ataque, defensa y auditoría</span><span class="en">Offence, defence &amp; auditing</span></p>
+              </div>
+            </div>
+            <div class="chips">
+              <span class="chip"><i class="tech-icon ti-kalilinux" aria-hidden="true"></i>Kali Linux</span>
+              <span class="chip"><i class="tech-icon ti-metasploit" aria-hidden="true"></i>Metasploit</span>
+              <span class="chip"><i class="tech-icon ti-burpsuite" aria-hidden="true"></i>Burp Suite</span>
+              <span class="chip"><i class="tech-icon ti-wireshark" aria-hidden="true"></i>Wireshark</span>
+              <span class="chip"><i class="tech-icon ti-owasp" aria-hidden="true"></i>OWASP</span>
+              <span class="chip"><i class="tech-icon ti-openssl" aria-hidden="true"></i>OpenSSL</span>
+              <span class="chip">Nmap</span>
+              <span class="chip">SIEM</span>
+              <span class="chip">IDS/IPS</span>
+              <span class="chip">Zero Trust</span>
+            </div>
+          </article>
+
+          <article class="stack-card reveal" style="--d:3">
+            <div class="stack-head">
+              <div class="stack-icon"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg></div>
+              <div>
+                <h3><span class="es">Desarrollo y datos</span><span class="en">Development &amp; data</span></h3>
+                <p class="stack-sub"><span class="es">Código, datos e inteligencia artificial</span><span class="en">Code, data &amp; artificial intelligence</span></p>
+              </div>
+            </div>
+            <div class="chips">
+              <span class="chip"><i class="tech-icon ti-python" aria-hidden="true"></i>Python</span>
+              <span class="chip"><i class="tech-icon ti-c" aria-hidden="true"></i>C</span>
+              <span class="chip"><i class="tech-icon ti-javascript" aria-hidden="true"></i>JavaScript</span>
+              <span class="chip"><i class="tech-icon ti-git" aria-hidden="true"></i>Git</span>
+              <span class="chip"><i class="tech-icon ti-github" aria-hidden="true"></i>GitHub</span>
+              <span class="chip"><i class="tech-icon ti-postgresql" aria-hidden="true"></i>PostgreSQL</span>
+              <span class="chip"><i class="tech-icon ti-mysql" aria-hidden="true"></i>MySQL</span>
+              <span class="chip"><i class="tech-icon ti-sqlite" aria-hidden="true"></i>SQLite</span>
+              <span class="chip"><i class="tech-icon ti-qiskit" aria-hidden="true"></i>Qiskit</span>
+              <span class="chip"><i class="tech-icon ti-ffmpeg" aria-hidden="true"></i>FFmpeg</span>
+              <span class="chip"><i class="tech-icon ti-gstreamer" aria-hidden="true"></i>GStreamer</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         03 · PROJECTS
+         ==================================================================== -->
+    <section class="section" id="proyectos">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-meta">
+            <span class="section-index">03</span>
+            <span class="section-kicker">~/proyectos</span>
+          </div>
+          <h2 class="section-title">
+            <span class="es">Código abierto que uso a diario.</span>
+            <span class="en">Open source I use every day.</span>
+          </h2>
+          <p class="section-lead">
+            <span class="es">Siete proyectos originales en GitHub, todos bajo GPL-3.0, nacidos de problemas reales del ecosistema Linux y GNOME.</span>
+            <span class="en">Seven original projects on GitHub, all under GPL-3.0, born from real problems in the Linux and GNOME ecosystem.</span>
+          </p>
+        </div>
+
+        <!-- Featured 01 · Gnome Theme Manager -->
+        <article class="featured reveal">
+          <div class="featured-media">
+            <div class="window-frame">
+              <div class="window-bar" aria-hidden="true">
+                <span class="tdot red"></span><span class="tdot yellow"></span><span class="tdot green"></span>
+                <span class="window-title">Gnome Theme Manager — 5.0.1 Beta</span>
+              </div>
+              <img src="assets/img/gtm.webp" alt="Captura de Gnome Theme Manager mostrando el asistente de bienvenida y el catálogo de temas de GNOME" data-es-alt="Captura de Gnome Theme Manager mostrando el asistente de bienvenida y el catálogo de temas de GNOME" data-en-alt="Screenshot of Gnome Theme Manager showing the welcome assistant and the GNOME theme catalogue" width="1500" height="1021" loading="lazy" decoding="async">
+            </div>
+          </div>
+
+          <div class="featured-body">
+            <div class="featured-top">
+              <span class="project-number">01</span>
+              <span class="project-badge"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg><span data-repo-stars="Gnome-Theme-Manager">26</span></span>
+              <span class="project-badge">GPL-3.0</span>
+              <span class="project-badge">v5.0.1 Beta</span>
+            </div>
+            <h3 class="featured-title">Gnome Theme Manager</h3>
+            <p class="featured-tagline">
+              <span class="es">El centro de control de temas para GNOME.</span>
+              <span class="en">The theme control centre for GNOME.</span>
+            </p>
+            <p class="featured-desc">
+              <span class="es">Aplicación nativa GTK4/Libadwaita para explorar, descargar, instalar y aplicar miles de temas de gnome-look.org sin salir del escritorio: GTK, GNOME Shell, iconos, cursores, GDM, GRUB y Plymouth.</span>
+              <span class="en">A native GTK4/Libadwaita app to browse, download, install and apply thousands of themes from gnome-look.org without leaving the desktop: GTK, GNOME Shell, icons, cursors, GDM, GRUB and Plymouth.</span>
+            </p>
+            <ul class="feature-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span class="es">Instalación y aplicación en un clic, para tu usuario o para todo el sistema con PolicyKit.</span><span class="en">One-click install and apply, either per user or system-wide via PolicyKit.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span class="es">Biblioteca personal, historial de instalaciones y códigos GTM1 para compartir tus temas.</span><span class="en">Personal library, install history and GTM1 codes to share your theme picks.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span class="es">Disponible como AppImage y en la AUR de Arch Linux (<code>gnome-theme-manager</code>).</span><span class="en">Ships as an AppImage and is available on the Arch AUR (<code>gnome-theme-manager</code>).</span></li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Python</span><span class="tag">GTK4</span><span class="tag">Libadwaita</span><span class="tag">PolicyKit</span><span class="tag">AppImage</span><span class="tag">AUR</span><span class="tag">gnome-look.org</span>
+            </div>
+            <div class="project-links">
+              <a class="btn btn-primary btn-sm" href="https://github.com/unaibenidorm/Gnome-Theme-Manager" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
+                <span class="es">Ver en GitHub</span><span class="en">View on GitHub</span>
+              </a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/unaibenidorm/Gnome-Theme-Manager/releases" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+                <span class="es">Descargar</span><span class="en">Download</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Featured 02 · WaveSync -->
+        <article class="featured reversed reveal">
+          <div class="featured-body">
+            <div class="featured-top">
+              <span class="project-number">02</span>
+              <span class="project-badge"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg><span data-repo-stars="WaveSync">1</span></span>
+              <span class="project-badge">GPL-3.0</span>
+              <span class="project-badge">GTK4 · GStreamer</span>
+            </div>
+            <h3 class="featured-title">WaveSync</h3>
+            <p class="featured-tagline">
+              <span class="es">Sincronización de audio para vídeo con precisión sub-milisegundo.</span>
+              <span class="en">Sub-millisecond audio synchronisation for video.</span>
+            </p>
+            <p class="featured-desc">
+              <span class="es">Extrae la pista de audio de una segunda versión —otro doblaje, otro idioma, otra resolución— y la alinea con el vídeo maestro sin recodificar un solo fotograma. Pensada para montar versiones dobladas sobre lanzamientos 4K Remux o HDR.</span>
+              <span class="en">It extracts the audio track from a second release — another dub, language or resolution — and aligns it to the master video without re-encoding a single frame. Built for pairing dubbed tracks with 4K Remux or HDR releases.</span>
+            </p>
+            <ul class="feature-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span class="es">Tres etapas: anclaje visual, refinamiento con GCC-PHAT y detección de cortes y fps con RANSAC.</span><span class="en">Three stages: visual anchoring, GCC-PHAT refinement and RANSAC-driven cut and fps detection.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span class="es">Detección automática de cambios de framerate (25 ↔ 23.976 ↔ 24 fps) y modelado de deriva lineal.</span><span class="en">Automatic framerate-change detection (25 ↔ 23.976 ↔ 24 fps) and linear drift modelling.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span class="es">Cambio instantáneo entre pistas con GStreamer y <code>gtk4paintablesink</code>, sin latencia.</span><span class="en">Instant, gapless switching between tracks with GStreamer and <code>gtk4paintablesink</code>.</span></li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Python</span><span class="tag">GTK4</span><span class="tag">Libadwaita</span><span class="tag">GStreamer</span><span class="tag">FFmpeg</span><span class="tag">GCC-PHAT</span><span class="tag">RANSAC</span>
+            </div>
+            <div class="project-links">
+              <a class="btn btn-primary btn-sm" href="https://github.com/unaibenidorm/WaveSync" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
+                <span class="es">Ver en GitHub</span><span class="en">View on GitHub</span>
+              </a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/unaibenidorm/WaveSync#readme" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+                <span class="es">Cómo funciona</span><span class="en">How it works</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="featured-media">
+            <div class="wavesync-visual" role="img" aria-label="Ilustración de WaveSync: dos pistas de audio sincronizadas con precisión inferior a un milisegundo" data-es-aria-label="Ilustración de WaveSync: dos pistas de audio sincronizadas con precisión inferior a un milisegundo" data-en-aria-label="WaveSync illustration: two audio tracks synced with sub-millisecond precision">
+              <div class="ws-head" aria-hidden="true">
+                <img src="assets/img/wavesync-icon.webp" alt="" width="512" height="512" loading="lazy" decoding="async">
+                <div>
+                  <div class="ws-name">WaveSync</div>
+                  <div class="ws-sub">AUDIO SYNC ENGINE</div>
+                </div>
+                <span class="ws-license">GPL-3.0</span>
+              </div>
+              <div class="ws-track" aria-hidden="true">
+                <span class="ws-label">MASTER A<br>4K REMUX</span>
+                <div class="ws-bars" id="wsBarsA"></div>
+              </div>
+              <div class="ws-track ws-track-dub" aria-hidden="true">
+                <span class="ws-label">SOURCE B<br>DUB · 25 FPS</span>
+                <div class="ws-bars" id="wsBarsB"></div>
+              </div>
+              <div class="ws-metrics" aria-hidden="true">
+                <span><b>&lt; 1 ms</b> <span class="es">precisión</span><span class="en">precision</span></span>
+                <span><b>25 ↔ 23.976</b> fps</span>
+                <span class="ws-ok">✓ <span class="es">sincronización bloqueada</span><span class="en">sync locked</span></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projects grid -->
+        <div class="projects-grid">
+          <!-- beQS -->
+          <article class="project-card reveal" style="--d:0">
+            <div class="pc-media">
+              <img src="assets/img/beqs-2.webp" alt="Extensión beQS: editor de diseño de ajustes rápidos en GNOME" data-es-alt="Extensión beQS: editor de diseño de ajustes rápidos en GNOME" data-en-alt="beQS extension: quick toggles layout editor in GNOME" width="614" height="645" loading="lazy" decoding="async">
+            </div>
+            <div class="pc-body">
+              <div class="pc-head">
+                <h3>beQS · Better Quick Settings</h3>
+                <span class="pc-stars" title="GitHub stars"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg><span data-repo-stars="beQS">0</span></span>
+              </div>
+              <p class="pc-desc">
+                <span class="es">Extensión para GNOME Shell 48–50+ que convierte el menú de ajustes rápidos en un centro de control: mezclador de volumen por aplicación, widgets de clima y multimedia, animaciones y diseño a medida.</span>
+                <span class="en">A GNOME Shell 48–50+ extension that turns Quick Settings into a full control centre: per-app volume mixer, weather and media widgets, custom animations and layouts.</span>
+              </p>
+              <div class="tag-row"><span class="tag">GJS</span><span class="tag">GNOME Shell 48–50+</span><span class="tag">GPL-3.0</span></div>
+            </div>
+            <div class="pc-foot">
+              <span class="pc-lang"><span class="dot dot-js"></span>JavaScript</span>
+              <div class="pc-links">
+                <a href="https://github.com/unaibenidorm/beQS" target="_blank" rel="noopener noreferrer" aria-label="beQS en GitHub" data-es-aria-label="beQS en GitHub" data-en-aria-label="beQS on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- GnomeVantage -->
+          <article class="project-card reveal" style="--d:1">
+            <div class="pc-media">
+              <img src="assets/img/vantage.webp" alt="Extensión GnomeVantage con controles para portátiles Lenovo IdeaPad y Legion" data-es-alt="Extensión GnomeVantage con controles para portátiles Lenovo IdeaPad y Legion" data-en-alt="GnomeVantage extension with controls for Lenovo IdeaPad and Legion laptops" width="646" height="951" loading="lazy" decoding="async">
+            </div>
+            <div class="pc-body">
+              <div class="pc-head">
+                <h3>GnomeVantage</h3>
+                <span class="pc-stars" title="GitHub stars"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg><span data-repo-stars="GnomeVantage">0</span></span>
+              </div>
+              <p class="pc-desc">
+                <span class="es">Port de PlasmaVantage a GNOME 45–51 para portátiles Lenovo Legion e IdeaPad: carga rápida, conservación de batería, gráficos híbridos, teclado y touchpad desde el panel del sistema.</span>
+                <span class="en">A port of PlasmaVantage to GNOME 45–51 for Lenovo Legion and IdeaPad laptops: fast charge, battery conservation, hybrid graphics, keyboard and touchpad controls right from the panel.</span>
+              </p>
+              <div class="tag-row"><span class="tag">GJS</span><span class="tag">GNOME Shell 45–51</span><span class="tag">LenovoLegionLinux</span></div>
+            </div>
+            <div class="pc-foot">
+              <span class="pc-lang"><span class="dot dot-js"></span>JavaScript</span>
+              <div class="pc-links">
+                <a href="https://github.com/unaibenidorm/GnomeVantage" target="_blank" rel="noopener noreferrer" aria-label="GnomeVantage en GitHub" data-es-aria-label="GnomeVantage en GitHub" data-en-aria-label="GnomeVantage on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Samsung Galaxy Book driver -->
+          <article class="project-card reveal" style="--d:2">
+            <div class="pc-media pc-term">
+              <div class="mini-term" aria-hidden="true">
+                <p><span class="ok">$</span> dkms status</p>
+                <p>ov02c10/1.0: <span class="ok">installed</span></p>
+                <p><span class="ok">$</span> dmesg | grep ov02c10</p>
+                <p><span class="dim">ov02c10: external clock 26000000 Hz</span></p>
+                <p><span class="ok">✓</span> sensor probed · webcam ready</p>
+              </div>
+            </div>
+            <div class="pc-body">
+              <div class="pc-head">
+                <h3>Samsung Galaxy Book · driver OV02C10</h3>
+                <span class="pc-stars" title="GitHub stars"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg><span data-repo-stars="Samsung-Galaxy-Book-ov02c10-webcam-driver">2</span></span>
+              </div>
+              <p class="pc-desc">
+                <span class="es">Módulo de kernel DKMS para la webcam OmniVision OV02C10 del Galaxy Book3 Ultra: habilita el reloj externo de 26 MHz y moderniza las APIs de reloj para kernels 6.12+ y 6.17+.</span>
+                <span class="en">A DKMS kernel module for the OmniVision OV02C10 webcam in the Galaxy Book3 Ultra: enables the 26 MHz external clock and updates the clock APIs for kernels 6.12+ and 6.17+.</span>
+              </p>
+              <div class="tag-row"><span class="tag">C</span><span class="tag">DKMS</span><span class="tag">Linux kernel</span><span class="tag">IPU6</span></div>
+            </div>
+            <div class="pc-foot">
+              <span class="pc-lang"><span class="dot dot-c"></span>C</span>
+              <div class="pc-links">
+                <a href="https://github.com/unaibenidorm/Samsung-Galaxy-Book-ov02c10-webcam-driver" target="_blank" rel="noopener noreferrer" aria-label="Driver OV02C10 en GitHub" data-es-aria-label="Driver OV02C10 en GitHub" data-en-aria-label="OV02C10 driver on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- NordGnome -->
+          <article class="project-card reveal" style="--d:3">
+            <div class="pc-media">
+              <img src="assets/img/nordgnome.webp" alt="Extensión NordGnome para GNOME Shell con el menú de NordVPN" data-es-alt="Extensión NordGnome para GNOME Shell con el menú de NordVPN" data-en-alt="NordGnome extension for GNOME Shell showing the NordVPN menu" width="361" height="342" loading="lazy" decoding="async">
+            </div>
+            <div class="pc-body">
+              <div class="pc-head">
+                <h3>NordGnome</h3>
+                <span class="pc-stars" title="GitHub stars"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg><span data-repo-stars="NordGnome">0</span></span>
+              </div>
+              <p class="pc-desc">
+                <span class="es">Extensión para GNOME Shell 45+ que conecta y desconecta NordVPN desde el panel de ajustes rápidos, con kill switch, auto-conexión y selección de tecnología NordLynx u OpenVPN.</span>
+                <span class="en">A GNOME Shell 45+ extension to connect and disconnect NordVPN straight from Quick Settings, with kill switch, auto-connect and NordLynx or OpenVPN technology selection.</span>
+              </p>
+              <div class="tag-row"><span class="tag">GJS</span><span class="tag">GNOME Shell 45+</span><span class="tag">NordVPN</span></div>
+            </div>
+            <div class="pc-foot">
+              <span class="pc-lang"><span class="dot dot-js"></span>JavaScript</span>
+              <div class="pc-links">
+                <a href="https://github.com/unaibenidorm/NordGnome" target="_blank" rel="noopener noreferrer" aria-label="NordGnome en GitHub" data-es-aria-label="NordGnome en GitHub" data-en-aria-label="NordGnome on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+                <a href="https://extensions.gnome.org/extension/9931/nordgnome/" target="_blank" rel="noopener noreferrer" aria-label="NordGnome en extensions.gnome.org" data-es-aria-label="NordGnome en extensions.gnome.org" data-en-aria-label="NordGnome on extensions.gnome.org"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- WarpGnome -->
+          <article class="project-card reveal" style="--d:4">
+            <div class="pc-media">
+              <img src="assets/img/warpgome.webp" alt="Extensión WarpGnome con los ajustes de Cloudflare WARP en GNOME Shell" data-es-alt="Extensión WarpGnome con los ajustes de Cloudflare WARP en GNOME Shell" data-en-alt="WarpGnome extension showing Cloudflare WARP settings in GNOME Shell" width="623" height="424" loading="lazy" decoding="async">
+            </div>
+            <div class="pc-body">
+              <div class="pc-head">
+                <h3>WarpGnome</h3>
+                <span class="pc-stars" title="GitHub stars"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg><span data-repo-stars="WarpGnome">0</span></span>
+              </div>
+              <p class="pc-desc">
+                <span class="es">Extensión para GNOME Shell 45+ para activar o desactivar Cloudflare WARP desde el panel del sistema, con estado en tiempo real y acceso directo a modo, protocolo y 1.1.1.1 for Families.</span>
+                <span class="en">A GNOME Shell 45+ extension to toggle Cloudflare WARP from the system panel, with real-time status and quick access to mode, protocol and 1.1.1.1 for Families.</span>
+              </p>
+              <div class="tag-row"><span class="tag">GJS</span><span class="tag">GNOME Shell 45+</span><span class="tag">Cloudflare WARP</span></div>
+            </div>
+            <div class="pc-foot">
+              <span class="pc-lang"><span class="dot dot-js"></span>JavaScript</span>
+              <div class="pc-links">
+                <a href="https://github.com/unaibenidorm/WarpGnome" target="_blank" rel="noopener noreferrer" aria-label="WarpGnome en GitHub" data-es-aria-label="WarpGnome en GitHub" data-en-aria-label="WarpGnome on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+                <a href="https://extensions.gnome.org/extension/9782/warpgnome/" target="_blank" rel="noopener noreferrer" aria-label="WarpGnome en extensions.gnome.org" data-es-aria-label="WarpGnome en extensions.gnome.org" data-en-aria-label="WarpGnome on extensions.gnome.org"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- GitHub CTA -->
+          <article class="project-card project-cta reveal" style="--d:5">
+            <div class="pc-cta-inner">
+              <div class="pc-cta-icon"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></div>
+              <h3><span class="es">¿Quieres ver el resto?</span><span class="en">Want to see the rest?</span></h3>
+              <p><span class="es">Más experimentos, forks y contribuciones en mi perfil de GitHub.</span><span class="en">More experiments, forks and contributions on my GitHub profile.</span></p>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/unaibenidorm?tab=repositories" target="_blank" rel="noopener noreferrer">
+                <span class="es">Explorar GitHub</span><span class="en">Explore GitHub</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         04 · EXPERIENCE & EDUCATION
+         ==================================================================== -->
+    <section class="section section-alt" id="trayectoria">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-meta">
+            <span class="section-index">04</span>
+            <span class="section-kicker">~/trayectoria</span>
+          </div>
+          <h2 class="section-title">
+            <span class="es">Experiencia, formación y todo lo aprendido por el camino.</span>
+            <span class="en">Experience, education and everything learned along the way.</span>
+          </h2>
+          <p class="section-lead">
+            <span class="es">Dos etapas profesionales, un ciclo superior recién terminado y la costumbre de no dejar nunca de aprender.</span>
+            <span class="en">Two professional roles, a freshly completed higher-level degree and a habit of never stopping learning.</span>
+          </p>
+        </div>
+
+        <div class="timeline-grid">
+          <!-- Experience -->
+          <div class="reveal">
+            <h3 class="timeline-heading">
+              <span class="tl-icon"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"></use></svg></span>
+              <span class="es">Experiencia</span><span class="en">Experience</span>
+            </h3>
+            <div class="tl-list">
+              <article class="tl-card">
+                <div class="tl-top">
+                  <span class="tl-date">Sep 2026 – Nov 2026</span>
+                  <span class="tl-place"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"></use></svg><span class="es">Praga, Chequia</span><span class="en">Prague, Czech Republic</span></span>
+                </div>
+                <h4 class="tl-role"><span class="es">Especialista en TI</span><span class="en">IT Specialist</span></h4>
+                <p class="tl-org">Algotech Czech Republic</p>
+                <p class="tl-desc">
+                  <span class="es">Tres meses en Praga como especialista de TI en una compañía tecnológica checa especializada en servicios cloud, centros de datos e infraestructura empresarial.</span>
+                  <span class="en">Three months in Prague as an IT specialist at a Czech technology company focused on cloud services, data centres and enterprise infrastructure.</span>
+                </p>
+                <div class="tag-row"><span class="tag">IT Specialist</span><span class="tag">Cloud services</span><span class="tag">Data centers</span></div>
+              </article>
+
+              <article class="tl-card">
+                <div class="tl-top">
+                  <span class="tl-date">Mar 2026 – Jun 2026</span>
+                  <span class="tl-place"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"></use></svg><span class="es">Benidorm, España</span><span class="en">Benidorm, Spain</span></span>
+                </div>
+                <h4 class="tl-role"><span class="es">Técnico de TI</span><span class="en">IT Technician</span></h4>
+                <p class="tl-org">Centauro Rent a Car</p>
+                <p class="tl-desc">
+                  <span class="es">Gestión de incidencias, soporte técnico y actualización de sistemas y servicios.</span>
+                  <span class="en">Incident management, technical support and system and service updates.</span>
+                </p>
+                <div class="tag-row">
+                  <span class="tag"><span class="es">Soporte técnico</span><span class="en">Tech support</span></span>
+                  <span class="tag"><span class="es">Incidencias</span><span class="en">Incidents</span></span>
+                  <span class="tag"><span class="es">Sistemas</span><span class="en">Systems</span></span>
+                </div>
+              </article>
+
+              <article class="tl-card tl-card-learning">
+                <div class="tl-top">
+                  <span class="tl-date"><span class="es">En curso</span><span class="en">Ongoing</span></span>
+                </div>
+                <h4 class="tl-role"><span class="es">Siempre aprendiendo</span><span class="en">Always learning</span></h4>
+                <p class="tl-desc">
+                  <span class="es">Más de 40 certificaciones y títulos en ciberseguridad, cloud, IA, datos, redes y sistemas. Cada certificado es una excusa para montar un laboratorio y probarlo de verdad.</span>
+                  <span class="en">40+ certifications and degrees across cybersecurity, cloud, AI, data, networking and systems. Every certificate is an excuse to build a lab and try it for real.</span>
+                </p>
+                <a href="#certificaciones">
+                  <span class="es">Explorar las certificaciones</span><span class="en">Explore the certifications</span>
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+                </a>
+              </article>
+            </div>
+          </div>
+
+          <!-- Education -->
+          <div class="reveal" style="--d:1">
+            <h3 class="timeline-heading">
+              <span class="tl-icon"><svg class="icon" aria-hidden="true"><use href="#i-graduation"></use></svg></span>
+              <span class="es">Formación</span><span class="en">Education</span>
+            </h3>
+            <div class="tl-list">
+              <article class="tl-card">
+                <div class="tl-top">
+                  <span class="tl-date">2024 – 2026</span>
+                  <span class="tl-place"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"></use></svg><span class="es">Benidorm, España</span><span class="en">Benidorm, Spain</span></span>
+                </div>
+                <h4 class="tl-role"><span class="es">Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR)</span><span class="en">Higher-Level Technician in Network Computer Systems Administration (ASIR)</span></h4>
+                <p class="tl-org">IES Pere Maria Orts i Bosch</p>
+                <p class="tl-desc">
+                  <span class="es">Ciclo formativo de grado superior centrado en sistemas operativos, redes, bases de datos, servicios en red y seguridad informática.</span>
+                  <span class="en">A higher-level vocational programme focused on operating systems, networking, databases, network services and information security.</span>
+                </p>
+                <div class="grade-badge">
+                  <span><span class="es">Nota media</span><span class="en">Average grade</span></span>
+                  <strong class="es">8,59 / 10</strong><strong class="en">8.59 / 10</strong>
+                </div>
+                <div class="tag-row">
+                  <span class="tag"><span class="es">Sistemas operativos</span><span class="en">Operating systems</span></span>
+                  <span class="tag"><span class="es">Redes</span><span class="en">Networking</span></span>
+                  <span class="tag"><span class="es">Bases de datos</span><span class="en">Databases</span></span>
+                  <span class="tag"><span class="es">Seguridad</span><span class="en">Security</span></span>
+                </div>
+              </article>
+
+              <article class="tl-card">
+                <div class="tl-top">
+                  <span class="tl-date">2022 – 2024</span>
+                  <span class="tl-place"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"></use></svg><span class="es">Benidorm, España</span><span class="en">Benidorm, Spain</span></span>
+                </div>
+                <h4 class="tl-role"><span class="es">Bachillerato · Ciencias y Tecnología</span><span class="en">Baccalaureate · Science &amp; Technology</span></h4>
+                <p class="tl-org">IES L'Almadrava</p>
+                <p class="tl-desc">
+                  <span class="es">Matemáticas, Física y Química y Tecnología e Ingeniería, con una primera toma de contacto con la programación, las redes y los sistemas informáticos.</span>
+                  <span class="en">Mathematics, Physics &amp; Chemistry and Technology &amp; Engineering, with an early taste of programming, networking and computer systems.</span>
+                </p>
+                <div class="tag-row">
+                  <span class="tag"><span class="es">Matemáticas</span><span class="en">Mathematics</span></span>
+                  <span class="tag"><span class="es">Física y Química</span><span class="en">Physics &amp; Chemistry</span></span>
+                  <span class="tag"><span class="es">Tecnología</span><span class="en">Technology</span></span>
+                </div>
+              </article>
+
+              <article class="tl-card">
+                <div class="tl-top">
+                  <span class="tl-date">2025</span>
+                  <span class="tl-place"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"></use></svg><span class="es">Benidorm, España</span><span class="en">Benidorm, Spain</span></span>
+                </div>
+                <h4 class="tl-role"><span class="es">Cisco Networking Academy</span><span class="en">Cisco Networking Academy</span></h4>
+                <p class="tl-org">IES Pere Maria Orts i Bosch</p>
+                <p class="tl-desc">
+                  <span class="es">CCNA: Introduction to Networks e IT Essentials, impartidos en el IES como parte del ciclo de ASIR.</span>
+                  <span class="en">CCNA: Introduction to Networks and IT Essentials, taught at the school as part of the ASIR programme.</span>
+                </p>
+                <div class="tag-row"><span class="tag">CCNA</span><span class="tag">IT Essentials</span><span class="tag">Cisco</span></div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         05 · CERTIFICATIONS
+         ==================================================================== -->
+    <section class="section" id="certificaciones">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-meta">
+            <span class="section-index">05</span>
+            <span class="section-kicker">~/certificaciones</span>
+          </div>
+          <h2 class="section-title">
+            <span class="es">43 credenciales. Un solo lugar.</span>
+            <span class="en">43 credentials. One place.</span>
+          </h2>
+          <p class="section-lead">
+            <span class="es">Títulos oficiales, certificados profesionales y especializaciones en ciberseguridad, redes, cloud, IA y datos. Filtra por área o busca por tecnología, emisor o título.</span>
+            <span class="en">Official degrees, professional certificates and specializations across cybersecurity, networks, cloud, AI and data. Filter by area or search by skill, issuer or title.</span>
+          </p>
+        </div>
+
+        <div class="cert-stats reveal">
+          <div class="cert-stat">
+            <strong>43</strong>
+            <span><span class="es">Certificaciones y títulos</span><span class="en">Certifications &amp; degrees</span></span>
+          </div>
+          <div class="cert-stat">
+            <strong>15</strong>
+            <span><span class="es">Certificados profesionales</span><span class="en">Professional certificates</span></span>
+          </div>
+          <div class="cert-stat">
+            <strong>13</strong>
+            <span><span class="es">Credenciales de Cisco</span><span class="en">Cisco credentials</span></span>
+          </div>
+          <div class="cert-stat">
+            <strong>16</strong>
+            <span><span class="es">Emisores y organismos</span><span class="en">Issuers &amp; organisations</span></span>
+          </div>
+        </div>
+
+        <div class="cert-toolbar reveal">
+          <div class="filter-chips" role="group" aria-label="Filtrar por categoría" data-es-aria-label="Filtrar por categoría" data-en-aria-label="Filter by category">
+            <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true"><span class="es">Todas</span><span class="en">All</span><span class="count" data-count="all">43</span></button>
+            <button class="filter-chip" type="button" data-filter="cyber" aria-pressed="false"><span class="es">Ciberseguridad</span><span class="en">Cybersecurity</span><span class="count" data-count="cyber">17</span></button>
+            <button class="filter-chip" type="button" data-filter="systems" aria-pressed="false"><span class="es">Redes y sistemas</span><span class="en">Networks &amp; systems</span><span class="count" data-count="systems">8</span></button>
+            <button class="filter-chip" type="button" data-filter="ai" aria-pressed="false"><span class="es">IA y datos</span><span class="en">AI &amp; data</span><span class="count" data-count="ai">12</span></button>
+            <button class="filter-chip" type="button" data-filter="lang" aria-pressed="false"><span class="es">Idiomas</span><span class="en">Languages</span><span class="count" data-count="lang">4</span></button>
+            <button class="filter-chip" type="button" data-filter="academic" aria-pressed="false"><span class="es">Académico</span><span class="en">Academic</span><span class="count" data-count="academic">2</span></button>
+          </div>
+          <label class="cert-search">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+            <input id="certSearch" type="search" autocomplete="off" placeholder="Buscar por título, emisor o tecnología…" data-es-placeholder="Buscar por título, emisor o tecnología…" data-en-placeholder="Search by title, issuer or skill…" aria-label="Buscar certificaciones" data-es-aria-label="Buscar certificaciones" data-en-aria-label="Search certifications">
+          </label>
+        </div>
+
+        <noscript>
+          <p class="cert-empty">Activa JavaScript para explorar las 43 certificaciones, o consulta el listado completo en <a href="https://www.linkedin.com/in/unai-lomas-javaloyes-51050b345/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</p>
+        </noscript>
+
+        <div class="cert-grid" id="certGrid" aria-live="polite"></div>
+        <p class="cert-empty" id="certEmpty" hidden></p>
+
+        <div class="cert-more-wrap" id="certMoreWrap" hidden>
+          <button class="btn btn-ghost btn-sm" id="certMore" type="button" aria-expanded="false" aria-controls="certGrid">
+            <span id="certMoreLabel">Mostrar todas (43)</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"></use></svg>
+          </button>
+        </div>
+
+        <p class="cert-note">
+          <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+          <span class="es">Cada credencial verificable enlaza a su página oficial de verificación. Los datos proceden de los certificados originales.</span>
+          <span class="en">Every verifiable credential links to its official verification page. Data comes from the original certificates.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         06 · CONTACT
+         ==================================================================== -->
+    <section class="section contact-section" id="contacto">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <span class="section-kicker">06 · <span class="es">contacto</span><span class="en">contact</span></span>
+          <h2 class="contact-title">
+            <span class="es">¿Tienes un proyecto o una vacante? <span class="grad">Hablemos.</span></span>
+            <span class="en">Got a project or a role in mind? <span class="grad">Let's talk.</span></span>
+          </h2>
+          <p class="contact-lead">
+            <span class="es">Respondo rápido y en cualquiera de mis tres idiomas. Escríbeme un correo o encuéntrame en LinkedIn y GitHub.</span>
+            <span class="en">I reply quickly and in any of my three languages. Send me an email or find me on LinkedIn and GitHub.</span>
+          </p>
+
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:unaibenidorm@gmail.com">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
+              <span class="es">Enviar un correo</span><span class="en">Send an email</span>
+            </a>
+            <button class="btn btn-ghost" id="copyEmail" type="button" data-email="unaibenidorm@gmail.com">
+              <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg>
+              <span class="es">Copiar email</span><span class="en">Copy email</span>
+            </button>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/unai-lomas-javaloyes-51050b345/" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg>
+              LinkedIn
+            </a>
+          </div>
+
+          <div class="contact-socials">
+            <a class="social-link" href="mailto:unaibenidorm@gmail.com">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>unaibenidorm@gmail.com
+            </a>
+            <a class="social-link" href="https://github.com/unaibenidorm" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>@unaibenidorm
+            </a>
+            <span class="social-link">
+              <svg class="icon" aria-hidden="true"><use href="#i-map-pin"></use></svg>
+              <span class="es">Benidorm, Alicante · España</span><span class="en">Benidorm, Alicante · Spain</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="#inicio" aria-label="Unai Lomas — Inicio" data-es-aria-label="Unai Lomas — Volver al inicio" data-en-aria-label="Unai Lomas — Back to top">
+        <span class="brand-mark" aria-hidden="true">UL</span>
+        <span>Unai Lomas Javaloyes</span>
+      </a>
+      <nav class="footer-nav" aria-label="Navegación del pie de página" data-es-aria-label="Navegación del pie de página" data-en-aria-label="Footer navigation">
+        <a href="#sobre-mi"><span class="es">Sobre mí</span><span class="en">About</span></a>
+        <a href="#proyectos"><span class="es">Proyectos</span><span class="en">Projects</span></a>
+        <a href="#certificaciones"><span class="es">Certificaciones</span><span class="en">Certifications</span></a>
+        <a href="#contacto"><span class="es">Contacto</span><span class="en">Contact</span></a>
+        <a href="https://github.com/unaibenidorm" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+      <div class="footer-copy">
+        <span class="es">© 2026 Unai Lomas Javaloyes · Hecho con <span class="heart">♥</span> y software libre · <a href="https://github.com/unaibenidorm/unaibenidorm.github.io" target="_blank" rel="noopener noreferrer">Código fuente</a></span>
+        <span class="en">© 2026 Unai Lomas Javaloyes · Made with <span class="heart">♥</span> and open source · <a href="https://github.com/unaibenidorm/unaibenidorm.github.io" target="_blank" rel="noopener noreferrer">Source code</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Volver arriba" data-es-aria-label="Volver arriba" data-en-aria-label="Back to top">
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+  </button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

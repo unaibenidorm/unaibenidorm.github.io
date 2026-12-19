@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — Página no encontrada · Unai Lomas Javaloyes</title>
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#0a0908">
+  <meta name="color-scheme" content="dark light">
+  <link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/favicon-180.png">
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var t = localStorage.getItem('ulj-theme');
+        d.dataset.theme = t === 'light' || t === 'dark' ? t : 'dark';
+        var l = localStorage.getItem('ulj-lang');
+        d.lang = l === 'en' || l === 'es' ? l : 'es';
+      } catch (e) {
+        d.dataset.theme = d.dataset.theme || 'dark';
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <style>
+    .nf-wrap {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      max-width: 1020px;
+      min-height: 100vh;
+      min-height: 100dvh;
+      margin: 0 auto;
+      padding: 26px 24px 36px;
+    }
+    .nf-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .nf-main {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 0 44px;
+      text-align: center;
+    }
+    .nf-code {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(5.5rem, 19vw, 10.5rem);
+      line-height: 0.88;
+      letter-spacing: -0.065em;
+      filter: drop-shadow(0 18px 40px var(--glow));
+    }
+    .nf-title {
+      max-width: 640px;
+      margin-top: 14px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(1.35rem, 3.3vw, 2rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      text-wrap: balance;
+    }
+    .nf-lead {
+      max-width: 540px;
+      margin-top: 12px;
+      color: var(--text-2);
+      font-size: 0.97rem;
+      line-height: 1.65;
+    }
+    .nf-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 28px;
+    }
+    .nf-terminal {
+      width: min(100%, 640px);
+      margin-top: 36px;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 240, 228, 0.12);
+      background: var(--term-bg);
+      color: var(--term-text);
+      -webkit-backdrop-filter: blur(18px);
+      backdrop-filter: blur(18px);
+      box-shadow: 0 28px 64px -28px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(255, 255, 255, 0.03) inset;
+      overflow: hidden;
+      text-align: left;
+    }
+    .nf-terminal .terminal-body {
+      padding: 14px 18px 16px;
+      font-size: 0.74rem;
+      line-height: 1.9;
+    }
+    .nf-terminal p {
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+    .nf-foot {
+      padding-top: 22px;
+      border-top: 1px dashed var(--border);
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+    .nf-foot a {
+      color: var(--text-2);
+      text-decoration: underline;
+      text-decoration-color: var(--border-strong);
+      text-underline-offset: 3px;
+    }
+    .nf-foot a:hover {
+      color: var(--accent-2);
+    }
+    @media (max-width: 560px) {
+      .nf-wrap {
+        padding: 18px 16px 26px;
+      }
+      .nf-actions {
+        width: 100%;
+        flex-direction: column;
+      }
+      .nf-actions .btn {
+        width: 100%;
+      }
+      .nf-terminal .terminal-body {
+        font-size: 0.66rem;
+        padding: 12px 13px 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true" focusable="false">
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+  </svg>
+
+  <div class="nf-wrap">
+    <div class="nf-top">
+      <a class="brand" href="/" aria-label="Unai Lomas — Inicio">
+        <span class="brand-mark" aria-hidden="true">UL</span>
+        <span class="brand-text">unai<span class="brand-accent">.</span>lomas</span>
+      </a>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma">
+          <button class="lang-btn" type="button" data-lang="es" aria-pressed="true" aria-label="Español">ES</button>
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+        </div>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Cambiar tema claro u oscuro">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+        </button>
+      </div>
+    </div>
+
+    <main class="nf-main">
+      <div class="nf-code grad" aria-hidden="true">404</div>
+      <h1 class="nf-title">
+        <span class="es">Esta página no existe… o se ha ido a compilar.</span>
+        <span class="en">This page doesn't exist… or it went off to compile.</span>
+      </h1>
+      <p class="nf-lead">
+        <span class="es">El enlace puede estar roto o la página haber cambiado de sitio. Vuelve al inicio y sigue explorando.</span>
+        <span class="en">The link may be broken or the page may have moved. Head back home and keep exploring.</span>
+      </p>
+
+      <div class="nf-actions">
+        <a class="btn btn-primary" href="/">
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
+          <span class="es">Volver al inicio</span><span class="en">Back to home</span>
+        </a>
+        <a class="btn btn-ghost" href="/#proyectos">
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+          <span class="es">Ver proyectos</span><span class="en">See projects</span>
+        </a>
+        <a class="btn btn-ghost" href="https://github.com/unaibenidorm" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
+          GitHub
+        </a>
+      </div>
+
+      <div class="nf-terminal" aria-hidden="true">
+        <div class="terminal-bar">
+          <span class="tdot red"></span><span class="tdot yellow"></span><span class="tdot green"></span>
+          <span class="terminal-title">bash — 404</span>
+        </div>
+        <div class="terminal-body">
+          <p><span class="t-prompt">unai@fedora</span><span class="t-dim"> ~ ❯ </span>cd <span id="nfPath">/</span></p>
+          <p><span class="t-dim">bash: cd: <span id="nfPath2">/</span>: No such file or directory</span></p>
+          <p><span class="t-prompt">unai@fedora</span><span class="t-dim"> ~ ❯ </span>curl -sI https://unaibenidorm.github.io<span id="nfPath3"></span></p>
+          <p><span class="t-ok">HTTP/2 404</span> <span class="t-dim">— <span class="es">pero esto se arregla con un clic</span><span class="en">but this is one click away from fixed</span></span></p>
+          <p><span class="t-prompt">unai@fedora</span><span class="t-dim"> ~ ❯ </span><span class="t-cursor"></span></p>
+        </div>
+      </div>
+    </main>
+
+    <p class="nf-foot">
+      <span class="es">© 2026 Unai Lomas Javaloyes · <a href="/">unaibenidorm.github.io</a></span>
+      <span class="en">© 2026 Unai Lomas Javaloyes · <a href="/">unaibenidorm.github.io</a></span>
+    </p>
+  </div>
+
+  <script>
+    (function () {
+      var d = document.documentElement;
+      var titles = { es: '404 — Página no encontrada · Unai Lomas Javaloyes', en: '404 — Page not found · Unai Lomas Javaloyes' };
+      var descs = {
+        es: 'El enlace puede estar roto o la página haber cambiado de sitio. Vuelve al inicio y sigue explorando.',
+        en: 'The link may be broken or the page may have moved. Head back home and keep exploring.'
+      };
+      function setLang(lang) {
+        d.lang = lang === 'en' ? 'en' : 'es';
+        try { localStorage.setItem('ulj-lang', d.lang); } catch (e) {}
+        document.title = titles[d.lang];
+        var m = document.querySelector('meta[name="description"]');
+        if (!m) { m = document.createElement('meta'); m.name = 'description'; document.head.appendChild(m); }
+        m.setAttribute('content', descs[d.lang]);
+        Array.prototype.forEach.call(document.querySelectorAll('.lang-btn'), function (b) {
+          b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === d.lang));
+        });
+      }
+      function setTheme(theme) {
+        d.dataset.theme = theme === 'light' ? 'light' : 'dark';
+        try { localStorage.setItem('ulj-theme', d.dataset.theme); } catch (e) {}
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (m) m.setAttribute('content', d.dataset.theme === 'dark' ? '#0a0908' : '#faf6f0');
+      }
+      setLang(d.lang);
+      setTheme(d.dataset.theme);
+      Array.prototype.forEach.call(document.querySelectorAll('.lang-btn'), function (b) {
+        b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); });
+      });
+      var toggle = document.getElementById('themeToggle');
+      if (toggle) toggle.addEventListener('click', function () { setTheme(d.dataset.theme === 'light' ? 'dark' : 'light'); });
+      var path = location.pathname.length > 44 ? location.pathname.slice(0, 41) + '…' : location.pathname;
+      ['nfPath', 'nfPath2'].forEach(function (id) { var el = document.getElementById(id); if (el) el.textContent = path; });
+      var p3 = document.getElementById('nfPath3');
+      if (p3 && path !== '/') p3.textContent = path.length > 44 ? path.slice(0, 41) + '…' : path;
+    })();
+  </script>
+</body>
+</html>
